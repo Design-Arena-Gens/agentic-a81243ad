@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  min-height: 100vh;
+  background-image: radial-gradient(
+      circle at 10% 20%,
+      rgba(31, 91, 209, 0.35),
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 90% 10%,
+      rgba(18, 175, 170, 0.35),
+      transparent 50%
+    ),
+    radial-gradient(circle at 50% 100%, rgba(15, 118, 110, 0.2), transparent 55%);
+  background-color: #020617;
+}
+
+.bg-grid {
+  background-image: linear-gradient(
+      rgba(148, 163, 184, 0.09) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      90deg,
+      rgba(148, 163, 184, 0.09) 1px,
+      transparent 1px
+    );
+  background-size: 40px 40px;
+}
+
+.glass {
+  @apply bg-slate-900/40 backdrop-blur-xl border border-slate-700/40;
+}
